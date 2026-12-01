@@ -1,0 +1,6 @@
+{
+  "name": "OSI INSTA DETAILS EXTRACTOR",
+  "description": "Simulated cybersecurity research terminal workstation for structured profile analysis, manual test data configuration, and report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
